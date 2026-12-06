@@ -38,7 +38,7 @@ class ExplorerTest {
         }
 
         System.out.println("Total executions: " + totalExecutions);
-
+        System.out.println("Violation count: " + violations.size());
         if (!violations.isEmpty()) {
             System.out.println("Invariant violations:");
             violations.forEach(System.out::println);

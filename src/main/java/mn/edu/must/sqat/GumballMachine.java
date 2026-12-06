@@ -63,9 +63,10 @@ public class GumballMachine {
         if (gumballs > 0) {
             hasCoin = false;
             state = State.IDLE;
-        } else {
-            state = State.SOLD_OUT;
-        }
+       } else {
+    hasCoin = false;
+    state = State.SOLD_OUT;
+}
         return true;
     }
 
