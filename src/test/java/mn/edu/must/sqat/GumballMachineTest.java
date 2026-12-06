@@ -172,4 +172,17 @@ class GumballMachineTest {
         assertEquals(GumballMachine.State.IDLE, m.getState());
         assertEquals(3, m.getGumballs());
     }
+    @Test
+    void regressionFinalGumballClearsCoin() {
+    GumballMachine machine = new GumballMachine(1);
+
+    machine.insertCoin();
+    machine.turnCrank();
+
+    assertFalse(machine.hasCoin());
+    assertEquals(
+            GumballMachine.State.SOLD_OUT,
+            machine.getState()
+    );
+ }
 }

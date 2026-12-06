@@ -26,7 +26,7 @@ stateDiagram-v2
     SOLD_OUT --> SOLD_OUT: ejectCoin / false
     SOLD_OUT --> SOLD_OUT: turnCrank / false
     SOLD_OUT --> IDLE: refill(n>0) / true
-    ```
+```
 
 ## Part C — Загвар шалгагч (Bounded Model Checker)
 
@@ -67,3 +67,19 @@ false болж шинэчлэгдээгүйтэй холбоотой.
 Part B-ийн тест энэ алдааг илрүүлээгүй. Учир нь
 сүүлийн бөмбөлгийг гаргасны дараа hasCoin утгыг
 шалгаагүй байсан.
+
+## Part D1 — Алдааг дахин шалгах тест
+
+Part C дээр олсон хамгийн богино алдаатай дарааллыг
+ашиглан шинэ regression test нэмсэн.
+
+Дараалал: insertCoin -> turnCrank
+
+Тестийн үр дүн:
+- Нийт тест: 17
+- Амжилтгүй: 1
+- Алдаа: hasCoin() true хэвээр үлдсэн.
+- Үр дүн: BUILD FAILURE
+
+Энэ тест нь өмнө олсон алдааг дахин илрүүлж чадсан.
+Одоогоор үндсэн кодыг өөрчлөөгүй.
