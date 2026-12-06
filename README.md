@@ -27,3 +27,4 @@ stateDiagram-v2
     SOLD_OUT --> SOLD_OUT: turnCrank / false
     SOLD_OUT --> IDLE: refill(n>0) / true
     ```
+
