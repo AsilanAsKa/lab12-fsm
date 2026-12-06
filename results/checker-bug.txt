@@ -1,0 +1,265 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m---------------------< [0;36mmn.edu.must.sqat:lab12-fsm[0;1m >---------------------[m
+[[1;34mINFO[m] [1mBuilding lab12-fsm 1.0[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:resources[m [1m(default-resources)[m @ [36mlab12-fsm[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] skip non existing resourceDirectory /home/asilan/Documents/2026-2027A-F.CSA3113/starter (4)/lab12-fsm/src/main/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.13.0:compile[m [1m(default-compile)[m @ [36mlab12-fsm[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:2.6:testResources[m [1m(default-testResources)[m @ [36mlab12-fsm[0;1m ---[m
+[[1;34mINFO[m] Using 'UTF-8' encoding to copy filtered resources.
+[[1;34mINFO[m] skip non existing resourceDirectory /home/asilan/Documents/2026-2027A-F.CSA3113/starter (4)/lab12-fsm/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.13.0:testCompile[m [1m(default-testCompile)[m @ [36mlab12-fsm[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.2.5:test[m [1m(default-test)[m @ [36mlab12-fsm[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running mn.edu.must.sqat.[1mExplorerTest[m
+Total executions: 4095
+Invariant violations:
+Initial=0, sequence=[refill(2), insertCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[turnCrank, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, insertCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, insertCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, insertCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, ejectCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, ejectCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, ejectCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, ejectCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, refill(2), ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, refill(2), turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, insertCoin, turnCrank, refill(2), refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, ejectCoin, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, ejectCoin, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, ejectCoin, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, ejectCoin, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, ejectCoin, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, ejectCoin, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, ejectCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, insertCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, insertCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, insertCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, ejectCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, ejectCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, ejectCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, ejectCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, refill(2), ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, refill(2), turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, insertCoin, refill(2), refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, insertCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, insertCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, insertCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, ejectCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, ejectCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, ejectCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, ejectCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, refill(2), ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, refill(2), turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, ejectCoin, refill(2), refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, insertCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, insertCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, insertCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, ejectCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, ejectCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, ejectCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, ejectCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, refill(2), ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, refill(2), turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, turnCrank, refill(2), refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), ejectCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), ejectCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), ejectCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), refill(2), ejectCoin] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), refill(2), turnCrank] -> I3 violated
+Initial=1, sequence=[insertCoin, turnCrank, refill(2), refill(2), refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, insertCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, insertCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, insertCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, ejectCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, ejectCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, ejectCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, ejectCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, refill(2), ejectCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, refill(2), turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, insertCoin, turnCrank, refill(2), refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, ejectCoin, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, ejectCoin, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, ejectCoin, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, ejectCoin, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, ejectCoin, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, ejectCoin, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, ejectCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, turnCrank, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, turnCrank, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, turnCrank, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[ejectCoin, turnCrank, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, turnCrank, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[ejectCoin, turnCrank, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[ejectCoin, turnCrank, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, insertCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, insertCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, insertCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, ejectCoin, insertCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, ejectCoin, ejectCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, ejectCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, ejectCoin, refill(2)] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, refill(2), ejectCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, refill(2), turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, insertCoin, turnCrank, refill(2), refill(2)] -> I3 violated
+Initial=1, sequence=[turnCrank, ejectCoin, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, ejectCoin, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, ejectCoin, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, ejectCoin, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, ejectCoin, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[turnCrank, ejectCoin, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, ejectCoin, turnCrank, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, turnCrank, insertCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, turnCrank, insertCoin, turnCrank, insertCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, turnCrank, insertCoin, turnCrank, ejectCoin] -> I3 violated
+Initial=1, sequence=[turnCrank, turnCrank, insertCoin, turnCrank, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, turnCrank, insertCoin, turnCrank, refill(2)] -> I3 violated
+Initial=1, sequence=[turnCrank, turnCrank, ejectCoin, insertCoin, turnCrank] -> I3 violated
+Initial=1, sequence=[turnCrank, turnCrank, turnCrank, insertCoin, turnCrank] -> I3 violated
+Shortest counterexample (depth 2):
+Initial=1, sequence=[insertCoin, turnCrank] -> I3 violated
+[[1;31mERROR[m] [1;31mTests [0;1mrun: [0;1m1[m, [1;31mFailures: [0;1;31m1[m, Errors: 0, Skipped: 0, Time elapsed: 0.169 s[1;31m <<< FAILURE![m -- in mn.edu.must.sqat.[1mExplorerTest[m
+[[1;31mERROR[m] mn.edu.must.sqat.ExplorerTest.exploreAllSequencesAndCheckInvariants -- Time elapsed: 0.113 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Model checker found invariant violations ==> expected: <true> but was: <false>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertTrue.failNotTrue(AssertTrue.java:63)
+	at org.junit.jupiter.api.AssertTrue.assertTrue(AssertTrue.java:36)
+	at org.junit.jupiter.api.Assertions.assertTrue(Assertions.java:214)
+	at mn.edu.must.sqat.ExplorerTest.exploreAllSequencesAndCheckInvariants(ExplorerTest.java:51)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;31mERROR[m] [1;31mFailures: [m
+[[1;31mERROR[m] [1;31m  ExplorerTest.exploreAllSequencesAndCheckInvariants:51 Model checker found invariant violations ==> expected: <true> but was: <false>[m
+[[1;34mINFO[m] 
+[[1;31mERROR[m] [1;31mTests run: 1, Failures: 1, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  2.560 s
+[[1;34mINFO[m] Finished at: 2026-12-06T17:15:35+08:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:3.2.5:test[m [1m(default-test)[m on project [36mlab12-fsm[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mPlease refer to /home/asilan/Documents/2026-2027A-F.CSA3113/starter (4)/lab12-fsm/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] [1;31mPlease refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
